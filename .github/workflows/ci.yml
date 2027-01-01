@@ -30,7 +30,7 @@ jobs:
         run: go vet ./...
       - name: test (includes Go/JS scoring parity and catalog consistency)
         run: go test -race ./...
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.5.0
       - name: static binaries
